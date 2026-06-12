@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katalog Buku Abdurrazzaq Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <p class="eyebrow">Rak Bacaan &mdash; Jogja</p>
+      <h1>Katalog Buku Abdurrazzaq Store</h1>
+      <p class="tagline">Daftar judul yang tersedia, diperbarui langsung dari catatan stok kami.</p>
+    </div>
+  </header>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Cari judul atau penerbit&hellip;">
+    <select id="filterStatus">
+      <option value="all">Semua stok</option>
+      <option value="ada">Tersedia</option>
+      <option value="habis">Habis</option>
+    </select>
+  </div>
+
+  <div id="resultCount" class="result-count"></div>
+  <div id="loading" class="loading">Memuat katalog&hellip;</div>
+  <div id="errorMsg" class="error" style="display:none;"></div>
+
+  <main id="bookGrid" class="grid"></main>
+
+  <footer class="footer">
+    <p>Katalog ini memperbarui dirinya sendiri &mdash; setiap perubahan stok langsung tampil di sini.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
